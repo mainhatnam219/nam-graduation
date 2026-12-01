@@ -435,7 +435,7 @@ function applyTime(){
   const [H,M] = t.split(":").map(Number);
   const NOTE = "để ý thiệp của bạn nhé 😉";
   document.getElementById("invTime").innerHTML = known
-    ? `${t} · Chủ Nhật | 6.12.2026<small>Giờ hẹn chụp ảnh của ${who} (khung chụp ảnh sau buổi lễ: ${CFG.defaultTime} – ${CFG.endTime})</small>`
+    ? `${t} · Chủ Nhật | 6.12.2026<small>Giờ hẹn chụp ảnh của ${who}</small>`
     : `Chủ Nhật | 6.12.2026<small>Giờ hẹn chụp ảnh với Nam: theo thiệp của bạn nhé 😉</small>`;
   document.getElementById("subTime").innerHTML = known
     ? `Giờ hẹn của ${who}: <b>${t}</b> · khung chụp ảnh ${CFG.defaultTime} – ${CFG.endTime}`
