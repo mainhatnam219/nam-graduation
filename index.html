@@ -438,18 +438,11 @@ function applyTime(){
     ? `${t} · Chủ Nhật | 6.12.2026<small>Giờ hẹn chụp ảnh của ${who}</small>`
     : `Chủ Nhật | 6.12.2026<small>Giờ hẹn chụp ảnh với Nam: theo thiệp của bạn nhé 😉</small>`;
   document.getElementById("subTime").innerHTML = known
-    ? `Giờ hẹn của ${who}: <b>${t}</b> · khung chụp ảnh ${CFG.defaultTime} – ${CFG.endTime}`
+    ? `Giờ hẹn của ${who}: <b>${t}</b>`
     : `Giờ hẹn của bạn: <b>theo thiệp của bạn nhé</b> 😉`;
-  document.getElementById("tl").innerHTML = known ? (
-    `<li><b>Sáng</b><span>Nam dự lễ tốt nghiệp (ngồi trong hội trường suốt buổi lễ)</span></li>`+
-    `<li><b>11:00</b><span>Kết thúc lễ – Nam ra đứng đối diện cột cờ, phía Block B chờ mọi người</span></li>`+
-    (t!=="11:00" ? `<li><b>${t}</b><span><strong>Giờ hẹn của ${who}</strong> – chụp ảnh với Nam 📸</span></li>` : "")+
-    `<li><b>${CFG.endTime}</b><span>Kết thúc buổi chụp ảnh – cảm ơn mọi người đã đến 💛</span></li>`
-  ) : (
-    `<li><b>Sáng</b><span>Nam dự lễ tốt nghiệp (ngồi trong hội trường suốt buổi lễ)</span></li>`+
-    `<li><b>Sau lễ</b><span><strong>Gặp Nam chụp ảnh</strong> đối diện cột cờ, phía Block B – đúng giờ hẹn ghi trên thiệp của bạn 📸</span></li>`
-  );
-  if(known && t==="11:00") document.getElementById("tl").children[1].querySelector("span").innerHTML = `Kết thúc lễ – <strong>giờ hẹn của ${who}</strong>, chụp ảnh với Nam đối diện cột cờ, phía Block B 📸`;
+  document.getElementById("tl").innerHTML = known
+    ? `<li><b>${t}</b><span><strong>Nam hẹn ${who}</strong> chụp ảnh ở chỗ đối diện cột cờ, phía Block B 📸</span></li>`
+    : `<li><b>Giờ hẹn</b><span><strong>Gặp Nam chụp ảnh</strong> ở chỗ đối diện cột cờ, phía Block B, đúng giờ ghi trên thiệp của bạn 📸</span></li>`;
   document.getElementById("hintTime").innerHTML = known
     ? `Không cần đến sớm đâu, ${who} cứ có mặt lúc <b>${t}</b> ở chỗ đối diện cột cờ, phía Block B là gặp Nam nhé.`
     : `Không cần đến sớm đâu, cứ có mặt đúng giờ hẹn ghi trên thiệp của bạn ở chỗ đối diện cột cờ, phía Block B là gặp Nam nhé.`;
